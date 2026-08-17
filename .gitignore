@@ -1,0 +1,25 @@
+# Modelo de IA
+models/*.gguf
+models/
+
+# Banco de dados e dados locais
+data/*.db
+data/
+memory/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Ambiente
+.env
+.venv/
+venv/
+
+# Arquivos de backup
+*.bak
+
+# Termux
+.known_hosts
